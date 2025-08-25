@@ -1,0 +1,5 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "2025-07-09_09-49-19")(type "KiCad")(uri "${KIPRJMOD}/libraries/KiCADv6/2025-07-09_09-49-19.kicad_sym")(options "")(descr ""))
+  (lib (name "BSC010N04LS6ATMA1")(type "KiCad")(uri "${KIPRJMOD}/libraries/KiCADv6/BSC010N04LS6ATMA1.kicad_sym")(options "")(descr ""))
+)
